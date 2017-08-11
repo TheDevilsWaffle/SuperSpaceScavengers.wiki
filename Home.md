@@ -4,5 +4,6 @@
 <ul>
 <li><a href="https://github.com/TheDevilsWaffle/SuperSpaceScavengers/wiki/Environment">Environment</a></li>
 <li><a href="https://github.com/TheDevilsWaffle/SuperSpaceScavengers/wiki/ITEMS">Items</a></li>
+<li><a href="https://github.com/TheDevilsWaffle/SuperSpaceScavengers/wiki/Game-Loop">Gameplay</a></li>
 </ul>
 </p>
