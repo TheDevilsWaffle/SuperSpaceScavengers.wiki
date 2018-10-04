@@ -1,6 +1,5 @@
 <h3>SUPER SPACE SCAVENGERS</h3>
 <hr>
-<p>prove to me you can edit things by deleting this sentence: THEBARON315 IS A BIG OL' DUM DUM!</p>
 <p>
 <ul>
 <li><a href="https://github.com/TheDevilsWaffle/SuperSpaceScavengers/wiki/Environment">Environment</a></li>
